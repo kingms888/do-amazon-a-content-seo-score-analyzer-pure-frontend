@@ -1,0 +1,1 @@
+# do-amazon-a-content-seo-score-analyzer-pure-frontend
